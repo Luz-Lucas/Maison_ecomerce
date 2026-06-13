@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 33% 98%;
+    --foreground: 24 12% 12%;
+    --card: 40 33% 99%;
+    --card-foreground: 24 12% 12%;
+    --popover: 40 33% 99%;
+    --popover-foreground: 24 12% 12%;
+    --primary: 24 12% 12%;
+    --primary-foreground: 40 33% 97%;
+    --secondary: 38 22% 94%;
+    --secondary-foreground: 24 12% 16%;
+    --muted: 38 18% 93%;
+    --muted-foreground: 25 8% 42%;
+    --accent: 38 24% 90%;
+    --accent-foreground: 24 12% 14%;
+    --destructive: 0 50% 40%;
+    --destructive-foreground: 40 33% 97%;
+    --border: 36 14% 87%;
+    --input: 36 14% 85%;
+    --ring: 38 35% 54%;
+    --radius: 0.375rem;
+
+    --gold: 40 45% 62%;
+    --gold-dark: 38 38% 42%;
+    --gold-foreground: 24 12% 12%;
+    --sand: 38 24% 91%;
+    --champagne: 41 38% 86%;
+  }
+
+  .dark {
+    --background: 24 10% 7%;
+    --foreground: 38 20% 92%;
+    --card: 24 10% 9%;
+    --card-foreground: 38 20% 92%;
+    --popover: 24 10% 9%;
+    --popover-foreground: 38 20% 92%;
+    --primary: 38 20% 92%;
+    --primary-foreground: 24 10% 9%;
+    --secondary: 24 8% 13%;
+    --secondary-foreground: 38 20% 90%;
+    --muted: 24 8% 14%;
+    --muted-foreground: 35 10% 62%;
+    --accent: 24 8% 16%;
+    --accent-foreground: 38 20% 92%;
+    --destructive: 0 45% 45%;
+    --destructive-foreground: 38 20% 92%;
+    --border: 26 8% 18%;
+    --input: 26 8% 20%;
+    --ring: 40 45% 62%;
+
+    --gold: 41 50% 68%;
+    --gold-dark: 40 42% 56%;
+    --gold-foreground: 24 10% 9%;
+    --sand: 26 8% 15%;
+    --champagne: 30 12% 22%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  ::selection {
+    @apply bg-champagne text-foreground;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .scrollbar-none {
+    scrollbar-width: none;
+  }
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+}
