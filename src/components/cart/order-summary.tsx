@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { Lock, ShieldCheck, X } from "lucide-react";
@@ -184,7 +185,7 @@ export function OrderSummary({ subtotal }: { subtotal: number }) {
         variant="ghost"
         className="mt-2 w-full text-xs text-muted-foreground"
       >
-        <a href="/produtos">Continuar comprando</a>
+        <Link href="/produtos">Continuar comprando</Link>
       </Button>
     </div>
   );
